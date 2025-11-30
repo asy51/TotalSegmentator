@@ -1,0 +1,24 @@
+- total_mr
+    - humerus_left
+    - humerus_right
+    - scapula_left
+    - scapula_right
+    - clavicula_left
+    - clavicula_right
+- tissue_types_mr
+    - subcutaneous_fat
+    - skeletal_muscle
+- thigh_shoulder_muscles_mr
+    - deltoid
+    - supraspinatus
+    - infraspinatus
+    - subscapularis
+    - coracobrachial
+    - trapezius
+    - pectoralis_minor
+    - serratus_anterior
+    - teres_major
+    - triceps_brachii
+---
+- missing
+    - pectoralis major

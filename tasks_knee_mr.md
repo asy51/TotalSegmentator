@@ -1,0 +1,32 @@
+- appendicular_bones_mr
+    - patella
+    - tibia
+    - fibula
+- tissue_types_mr
+    - subcutaneous_fat
+    - skeletal_muscle
+- total_mr
+    - femur_left
+    - femur_right
+    - iliopsoas_left
+    - iliopsoas_right
+- thigh_shoulder_muscles_mr
+    - quadriceps_femoris_left
+    - quadriceps_femoris_right
+    - thigh_medial_compartment_left
+    - thigh_medial_compartment_right
+    - thigh_posterior_compartment_right
+    - thigh_posterior_compartment_left
+    - sartorius_left
+    - sartorius_right
+---
+- missing components
+    - cartilage
+    - meniscus
+    - fat pad
+    - ligament
+    - muscle subdivisions
+    - calf muscles (?)
+    - bursa
+    - intermuscular fat
+
